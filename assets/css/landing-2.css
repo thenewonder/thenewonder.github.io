@@ -50,10 +50,10 @@ body {
 .pb_section {
   padding: 10em 0; }
 
-.pb_cover_v3 a, .pb_xl_py_cover a {
+.pb_cover_v3 a:not(.btn), .pb_xl_py_cover a:not(.btn) {
   color: rgba(255, 255, 255, 0.5);
   border-bottom: 2px solid transparent; }
-  .pb_cover_v3 a:hover, .pb_xl_py_cover a:hover {
+  .pb_cover_v3 a:not(.btn):hover, .pb_xl_py_cover a:not(.btn):hover {
     color: white;
     /*
     border-bottom: 2px solid white; */}
